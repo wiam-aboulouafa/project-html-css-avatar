@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&display=swap');
+*{
+  font-family: "Ubuntu", sans-serif;
+  padding: 0;
+  margin: 0;
+
+}
+
+body{
+    background-image:linear-gradient(to right,#01022d , #000);
+
+  height: 100vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+a{
+  color: white;
+  text-decoration: none;
+
+}
+.container {
+  background-image:linear-gradient(to right,#040e7c6a 30%, #090ba05f),
+  url(avatar.jpg)
+  ;
+  width: 90%;
+  height: 649px;
+  background-position: right;
+}
+
+.container:hover{
+  background-image:linear-gradient(to right,#040e7c83 30%, transparent),
+  url(avatar.jpg)
+  ;
+
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.logo{
+  font-size: 30px;
+  text-transform: uppercase;
+}
+
+ul{
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  width: 60%;
+  text-transform: capitalize;
+}
+
+ul a{
+
+    border-bottom: 2px solid transparent;
+
+}
+
+ul a:hover{
+
+  border-bottom-color: white;
+}
+
+.content{
+
+  color: white;
+  width: 50%;
+  margin-top: 50px ;
+  padding: 30px;
+
+  
+}
+
+.content h2{
+  font-size: 100px;
+  text-transform: uppercase;
+}
+
+.content p{
+  letter-spacing: 3px;
+  width: 300px;
+  padding: 20px  0;
+}
+
+.content button{
+  font-size: 30px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.content button:hover{
+  background-color: transparent;
+  color: white;
+  border-color: white;
+  
+}
+
+
