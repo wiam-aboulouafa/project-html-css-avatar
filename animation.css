@@ -1,106 +1,163 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&display=swap');
 *{
-  font-family: "Ubuntu", sans-serif;
-  padding: 0;
-  margin: 0;
-
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: sans-serif;
 }
 
 body{
-    background-image:linear-gradient(to right,#01022d , #000);
-
-  height: 100vh; 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-}
-a{
-  color: white;
-  text-decoration: none;
-
-}
-.container {
-  background-image:linear-gradient(to right,#040e7c6a 30%, #090ba05f),
-  url(avatar.jpg)
-  ;
-  width: 90%;
-  height: 649px;
-  background-position: right;
+    background-color: black;
+    display: flex;
 }
 
-.container:hover{
-  background-image:linear-gradient(to right,#040e7c83 30%, transparent),
-  url(avatar.jpg)
-  ;
+.img-box{
+
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    flex-shrink:0;
 
 }
 
-header{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px;
+.img-box img{
+    width: 100%;
+
+}
+.profile{
+    display:flex ;
+    align-items: center;
+    gap:30px
+}
+.profile h2{
+    font-size: 20px;
+    text-transform: capitalize;
+
 }
 
-.logo{
-  font-size: 30px;
-  text-transform: uppercase;
+
+
+.menu{
+    background-color: #123;
+    width:60px;
+    height:100vh;
+    padding: 20px;
+    overflow: hidden;
+    transition: .5s;
+}
+
+.menu:hover{
+    width: 260px;
 }
 
 ul{
-  list-style: none;
-  display: flex;
-  justify-content: space-evenly;
-  width: 60%;
-  text-transform: capitalize;
+    list-style: none;
+    position: relative;
+    height: 95%;
 }
 
-ul a{
+ul li a{
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap:40px
+}
 
-    border-bottom: 2px solid transparent;
+ul li a:hover, .active, .data-info .box:hover, td:hover{
+    background-color: #ffffff55;
 
 }
 
-ul a:hover{
-
-  border-bottom-color: white;
+.log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.log-out a{
+    background-color:#a00 ;
 }
 
+ul li a i{
+    font-size: 30px;
+}
 .content{
-
-  color: white;
-  width: 50%;
-  margin-top: 50px ;
-  padding: 30px;
-
-  
+    width:100% ; 
+    margin: 10px;
 }
 
-.content h2{
-  font-size: 100px;
-  text-transform: uppercase;
+.title-info{
+    background-color: #0481ff;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    margin: 10px 0;
+
 }
 
-.content p{
-  letter-spacing: 3px;
-  width: 300px;
-  padding: 20px  0;
+.data-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.data-info .box{
+    background-color: #123;
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.data-info .box i{
+    font-size: 40px;
+}
+.data-info .box .data{
+    text-align: center;
 }
 
-.content button{
-  font-size: 30px;
-  padding: 6px 10px;
-  border-radius: 10px;
-  border: 2px solid transparent;
-  cursor: pointer;
+.data-info .box .data span{
+    font-size: 30px;
 }
 
-.content button:hover{
-  background-color: transparent;
-  color: white;
-  border-color: white;
-  
-}
+ table{
+    width: 100%;
+    text-align: center;
+    border-spacing: 8px;
+    
+    
+ }
+
+ td, th{
+    background-color: #123;
+    height: 40px;
+    border-radius: 8px;
+ }
+ th{
+    background-color: #5f8ebc;
+ }
+ .price, .count{
+    padding: 6px;
+    border-radius: 6px;
+ }
+ .price{
+    background-color: rgb(32, 176, 32);
+ }
+ .count{
+    background-color: gold;
+    color: black;
+ }
+
+
 
 
